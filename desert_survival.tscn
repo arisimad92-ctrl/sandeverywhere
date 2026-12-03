@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://e6a8pkk5hklp"]
+
+[ext_resource type="Script" uid="uid://c4wj104g02veq" path="res://scripts/desert_survival_slice.gd" id="1_ysodf"]
+
+[node name="SaharaSurvival" type="Node3D" unique_id=707083939]
+script = ExtResource("1_ysodf")
